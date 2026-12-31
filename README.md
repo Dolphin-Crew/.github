@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,50:3b82f6,100:a855f7&height=220&section=header&text=%3C%2F%3E%20Dolphin%20Crew&fontSize=58&fontColor=ffffff&fontAlignY=38&animation=fadeIn" width="100%" alt="Dolphin Crew" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,50:3b82f6,100:a855f7&height=220&section=header&text=%E2%80%B9%2F%E2%80%BA%20Dolphin%20Crew&fontSize=58&fontColor=ffffff&fontAlignY=38&animation=fadeIn" width="100%" alt="Dolphin Crew" />
 
 <div align="center">
 
